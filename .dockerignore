@@ -1,0 +1,8 @@
+.env
+.git
+__pycache__
+*.pyc
+qr_storage.db
+generated_qr
+qrbot.zip
+
