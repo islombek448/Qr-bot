@@ -39,8 +39,8 @@ The bot must be running continuously for media QR codes to work. Keep `/app/qr_s
 
 ## Features
 
-- High-resolution QR image with custom QR NOVA card design
-- Rounded modules, soft gradient background, scanner-friendly dark contrast
+- High-resolution QR image only, without a template or extra caption
+- Clean scanner-friendly dark QR on a white background
 - Photo, video, document, link, and text support
 - Media is not exposed in the QR itself; it is returned through Telegram
 - No token hardcoded in source code
